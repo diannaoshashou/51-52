@@ -1,0 +1,374 @@
+﻿仅从原始二进制文件读取可见字符串，含库定义或旧引用，不能认定为实际器件或有效路径。
+
+1.3（第一个C51工程）/51单片机/第一个c51工程.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：no1.hex
+1.3（第一个C51工程）/52单片机/第一个c51工程.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：no1.hex
+10.3.2(多路温度+双机通信)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：disp\disp.hex, 18b20\TC.hex
+10.3.2(多路温度+双机通信)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：disp\disp.hex, 18b20\TC.hex
+10.4.3(单片机测温+PC显示)/51单片机/s.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：18b20\TC.hex
+10.4.3(单片机测温+PC显示)/52单片机/s.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：18b20\TC.hex
+10.5.2(多机通信)/51单片机/scom.DSN | 文件内器件字符串（含库定义，不等于实际器件）：未识别 | Program File：Scom.hex, Scom2.hex, Scom3.hex
+10.5.2(多机通信)/52单片机/scom.DSN | 文件内器件字符串（含库定义，不等于实际器件）：未识别 | Program File：Scom.hex, Scom2.hex, Scom3.hex
+10.6.1(I2C时钟8563)/51单片机/8563.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：8563.hex
+10.6.1(I2C时钟8563)/52单片机/8563.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：8563.hex
+10.6.2（PS2键盘）/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+10.6.2（PS2键盘）/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+11.2(RTX-51例1)/51单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：OS_TEST.hex
+11.2(RTX-51例1)/52单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：OS_TEST.hex
+11.2(RTX-51例2)/51单片机/控制发光管闪亮.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：OS_TEST.hex
+11.2(RTX-51例2)/52单片机/控制发光管闪亮.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：OS_TEST.hex
+11.7(TRX51综合)/51单片机/All.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：Keil\all_main.hex, wuliao\wuliaoDriver.hex
+11.7(TRX51综合)/52单片机/All.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：Keil\all_main.hex, wuliao\wuliaoDriver.hex
+12.1(简易传送机)/51单片机/mov.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：Keil\test121.hex, driver\wuliao.hex
+12.1(简易传送机)/52单片机/mov.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：Keil\test121.hex, driver\wuliao.hex
+12.2(微波炉)/51单片机/WBL.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：Keil\all_main.hex
+12.2(微波炉)/52单片机/WBL.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：Keil\all_main.hex
+12.3(电梯仿真)/51单片机/ks.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：dtMain\dt_test.hex, driver\dt.hex
+12.3(电梯仿真)/52单片机/ks.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：dtMain\dt_test.hex, driver\dt.hex
+12.4(物料搬运加工)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：keil\wl_main.hex, Driver\wuliaoDriver.hex
+12.4(物料搬运加工)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：keil\wl_main.hex, Driver\wuliaoDriver.hex
+12.5(2009国赛题)/51单片机/All.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：Keil\all_main.hex, Dirver\wuliaoDriver.hex
+12.5(2009国赛题)/52单片机/All.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：Keil\all_main.hex, Dirver\wuliaoDriver.hex
+12.6(2010国赛题)/51单片机/All.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：Keil\all_main.hex, wuliao\wuliaoDriver.hex
+12.6(2010国赛题)/52单片机/All.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：Keil\all_main.hex, wuliao\wuliaoDriver.hex
+2.2.2（点亮发光二极管）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.2（点亮发光二极管）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.3（闪亮发光二极管1while）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.3（闪亮发光二极管1while）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.3（闪亮发光二极管2简化）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.3（闪亮发光二极管2简化）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.3（闪亮发光二极管3繁化）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.3（闪亮发光二极管3繁化）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数2无参）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数2无参）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数3变参）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数3变参）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数4有参）/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数4有参）/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.4（延时函数5探讨）/51单片机/显示函数执行机器周期数.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：disp8.hex
+2.2.4（延时函数5探讨）/52单片机/显示函数执行机器周期数.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：disp8.hex
+2.2.5（LED特效1循环快10慢5）/51单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效1循环快10慢5）/52单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效2函数快10慢5）/51单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效2函数快10慢5）/52单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效3for快10慢5）/51单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效3for快10慢5）/52单片机/闪亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效4渐亮）/51单片机/闪亮多个发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.2.5（LED特效4渐亮）/52单片机/闪亮多个发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+2.3.2(分组控制1)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制1)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制2)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制2)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制3)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制3)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制4)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.3.2(分组控制4)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：test.hex
+2.4.2(一开一灯1精典if)/51单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯1精典if)/52单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯2问号语法)/51单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯2问号语法)/52单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯3直接赋值)/51单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯3直接赋值)/52单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯4函数之妙)/51单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.2(一开一灯4函数之妙)/52单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.3(一开二灯1精典)/51单片机/1开关控制2个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.3(一开二灯1精典)/52单片机/1开关控制2个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.3(一开二灯2高级)/51单片机/1开关控制2个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.3(一开二灯2高级)/52单片机/1开关控制2个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯1组合逻辑)/51单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯1组合逻辑)/52单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯2巧逻辑)/51单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯2巧逻辑)/52单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯3问号之妙)/51单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯3问号之妙)/52单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯4超级)/51单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.4(二开一灯4超级)/52单片机/2开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.5(来电提示停电自锁)/51单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.4.5(来电提示停电自锁)/52单片机/1开关控制1个灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.1(双按钮起停)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.1(双按钮起停)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.2(一个按钮1不灵)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.2(一个按钮1不灵)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.2(一个按钮2消抖1)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.2(一个按钮2消抖1)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.2(一个按钮2消抖2)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.2(一个按钮2消抖2)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.3(延时自关灯1初级)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：del.hex
+2.5.3(延时自关灯1初级)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：del.hex
+2.5.3(延时自关灯2中级)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：del.hex
+2.5.3(延时自关灯2中级)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：del.hex
+2.5.4(一开多灯1 if-else)/51单片机/1开多灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.4(一开多灯1 if-else)/52单片机/1开多灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.4(一开多灯2 switch)/51单片机/1开多灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.4(一开多灯2 switch)/52单片机/1开多灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.5(1-2开3灯多控)/51单片机/2开3灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.5(1-2开3灯多控)/52单片机/2开3灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.5(2-3开2灯多控)/51单片机/3开2灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.5(2-3开2灯多控)/52单片机/3开2灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.5(3-2开2灯互锁)/51单片机/2开2灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.5(3-2开2灯互锁)/52单片机/2开2灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.6（按钮4状态）/51单片机/2.5.6.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.5.6（按钮4状态）/52单片机/2.5.6.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+2.6.2(有无键)/51单片机/keyScan(1，行列线在同一端口）/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.2(有无键)/51单片机/keyScan（2，行列线在两个端口）/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.2(有无键)/52单片机/keyScan(1，行列线在同一端口）/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.2(有无键)/52单片机/keyScan（2，行列线在两个端口）/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.3(扫描键值1基本)/51单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.3(扫描键值1基本)/52单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.3(扫描键值2for)/51单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.3(扫描键值2for)/52单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.3(扫描键值3数组)/51单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.3(扫描键值3数组)/52单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.4(反转取值1单IO口)/51单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.4(反转取值1单IO口)/52单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.4(反转取值2双IO口)/51单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.4(反转取值2双IO口)/52单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.5(单键判断)/51单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.6.5(单键判断)/52单片机/key.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：test.hex
+2.7(百变流水灯系列)/51单片机/2.7.10(指针)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.9(定时器)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.6(主循环)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.2(位操作2)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.2(位操作1)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.7(数组)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.12(可编程流水灯)/可编辑流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：lsd.hex
+2.7(百变流水灯系列)/51单片机/2.7.3(字节操作)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.5(for循环.........)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.8(函数)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.4(位移指令)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/51单片机/2.7.11(动态扫描)/动态扫描流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.10(指针)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.9(定时器)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.6(主循环)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.2(位操作2)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.2(位操作1)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.7(数组)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.12(可编程流水灯)/可编辑流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：lsd.hex
+2.7(百变流水灯系列)/52单片机/2.7.3(字节操作)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.5(for循环.........)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.8(函数)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.4(位移指令)/流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：1.hex
+2.7(百变流水灯系列)/52单片机/2.7.11(动态扫描)/动态扫描流水灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：1.hex
+3.1.1.1（数码管显示原理）/51单片机/LDE1.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：LED.hex
+3.1.1.1（数码管显示原理）/52单片机/LDE1.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：LED.hex
+3.1.1.2（4511译码驱动）/51单片机/LDE1.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.1.2（4511译码驱动）/52单片机/LDE1.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.1.3（574并行驱动）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.1.3（574并行驱动）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.1.4（164串行驱动）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.1.4（164串行驱动）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2a（基本扫描）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2a（基本扫描）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2b（带参数显示）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2b（带参数显示）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2c(全局变量显示)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2c(全局变量显示)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2d(缓存数组显示)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2d(缓存数组显示)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2e（用指针的显示）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.2e（用指针的显示）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.3(显示键值)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.2.3(显示键值)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：BCD.hex
+3.1.3.1（YL-显示电路）/51单片机/LED2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：未识别
+3.1.3.1（YL-显示电路）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：ad_da\Output\ad_da.hex
+3.1.3.1（YL-显示电路）/52单片机/LED2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：未识别
+3.1.3.1（YL-显示电路）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：ad_da\Output\ad_da.hex
+3.1.3.2（常规显示函数）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.3.2（常规显示函数）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.3.3（定时扫描）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.3.3（定时扫描）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.3.4（复用端口）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.3.4（复用端口）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.1(整数显示)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.1(整数显示)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.2（浮点数显示）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.2（浮点数显示）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.3（字符流动）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.3（字符流动）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.4（字符闪烁）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.4.4（字符闪烁）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.5.1（整数计算器）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.5.1（整数计算器）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.5.2（浮点数计算器）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.1.5.2（浮点数计算器）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+3.2.2.1a（8x8纵向扫描）/51单片机/点阵.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.1a（8x8纵向扫描）/52单片机/点阵.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.1b（8x8横向扫描）/51单片机/点阵.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.1b（8x8横向扫描）/52单片机/点阵.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.1c（8x8显示符号）/51单片机/点阵.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.1c（8x8显示符号）/52单片机/点阵.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.2a(8块点阵顺次扫描)/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.2a(8块点阵顺次扫描)/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.2b(8块点阵一起扫描)/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.2b(8块点阵一起扫描)/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.3a（显示任意字符）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.3a（显示任意字符）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.3b(显示字串及数据)/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.3b(显示字串及数据)/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.3c（精简字模数组）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.2.3c（精简字模数组）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.3.1(显示8x16字符1)/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.3.1(显示8x16字符1)/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.3.2(显示8x16字符2)/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.3.2(显示8x16字符2)/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.3.3(8x16字串流动)/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.3.3(8x16字串流动)/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.1（汉字显示）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.1（汉字显示）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.2a（汉字内码）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.2a（汉字内码）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.2b（结构数组）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.2b（结构数组）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.3（显示中英文）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.4.3（显示中英文）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.1a（反白）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.1a（反白）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.1b（反白扫频）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.1b（反白扫频）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.1c（拉幕）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.1c（拉幕）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.2（闪烁显示）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.2（闪烁显示）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.3（混合显示）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.3（混合显示）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.4（上下滚屏）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.4（上下滚屏）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.5（函数曲线）/51单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.2.5.5（函数曲线）/52单片机/点阵2.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：dz.hex
+3.3.2(1602基础函数)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.2(1602基础函数)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.3(1602各种显示)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.3(1602各种显示)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.2(1602移屏)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.2(1602移屏)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.3(1602预存两屏)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.3(1602预存两屏)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.4(1602自定义字符)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.4(1602自定义字符)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.5(不提倡缓存)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.5(不提倡缓存)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.6(1602扩展RAM)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.3.4.6(1602扩展RAM)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+3.4.2(12864基础函数)/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.2(12864基础函数)/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.3a(12864显示5x8字符)/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.3a(12864显示5x8字符)/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.3b(显示任意像素字)/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.3b(显示任意像素字)/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.4.1(12864混合显示)/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.4.1(12864混合显示)/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.4.2(数据转字串)/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.4.2(数据转字串)/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.5.1a（12864画点）/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.5.1a（12864画点）/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.5.1b（12864画矩形）/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.5.1b（12864画矩形）/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.5.2（12864反白显示）/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+3.4.5.2（12864反白显示）/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+4.2.2(1Hz闪亮发光管)/51单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+4.2.2(1Hz闪亮发光管)/52单片机/点亮发光管.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LED.hex
+4.2.3(自动路灯)/51单片机/按钮控制灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+4.2.3(自动路灯)/52单片机/按钮控制灯.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：key2_d.hex
+4.2.4(新式交通灯)/51单片机/jtd.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：南\jtd.hex, 西\jtd.hex, 东\jtd.hex, 钟\jtd.hex
+4.2.4(新式交通灯)/52单片机/jtd.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：南\jtd.hex, 西\jtd.hex, 东\jtd.hex, 钟\jtd.hex
+4.2.5(演奏音乐)/51单片机/PlayMusic.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：music.hex
+4.2.5(演奏音乐)/52单片机/PlayMusic.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：music.hex
+4.3.1(寻检法计数)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.3.1(寻检法计数)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.3.2(计数器计数)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.3.2(计数器计数)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.3.3(扩展计数量程)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+4.3.3(扩展计数量程)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+4.4.2(简易频率计)/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+4.4.2(简易频率计)/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+4.5.1.3（T2捕捉）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.5.1.3（T2捕捉）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.5.1a（查询方式）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.5.1a（查询方式）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.5.1b（门控方式）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.5.1b（门控方式）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+4.5.3（弈棋计时器）/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+4.5.3（弈棋计时器）/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex
+4.6.1（基本电子钟）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.1（基本电子钟）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.1（循环加调时钟）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.1（循环加调时钟）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.2（按位调时钟）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.2（按位调时钟）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.3（直接输数字时钟）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.3（直接输数字时钟）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.4（单键调时钟）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.2.4（单键调时钟）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, led.hex, 电机驱动模型\Step Motor.hex
+4.6.3（闹钟）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, time5.hex, 电机驱动模型\Step Motor.hex
+4.6.3（闹钟）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：led.hex, time5.hex, 电机驱动模型\Step Motor.hex
+4.6.4(农历钟)/51单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+4.6.4(农历钟)/52单片机/LCD.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：_12864.hex
+5.2.1（中断键盘）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+5.2.1（中断键盘）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex
+5.2.2（用INT0计数）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+5.2.2（用INT0计数）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+5.2.3（中断与通信）/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex, key.hex
+5.2.3（中断与通信）/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex, key.hex
+5.3.2（T0计数）/51单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+5.3.2（T0计数）/52单片机/LED.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：led.hex, 电机驱动模型\Step Motor.hex
+5.3.3(T2与按钮）/51单片机/计数与捕捉.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：t2ex.hex, t2ex.hex
+5.3.3(T2与按钮）/52单片机/计数与捕捉.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：t2ex.hex, t2ex.hex
+6.1.2(节电模式实验)/51单片机/PCON.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：t2ex.hex, PCON.hex
+6.1.2(节电模式实验)/52单片机/PCON.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：t2ex.hex, PCON.hex
+6.2.4(内置看门狗测试)/51单片机/PCON.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：t2ex.hex, wdt_test.hex
+6.2.4(内置看门狗测试)/52单片机/PCON.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52, AT89S52 | Program File：t2ex.hex, wdt_test.hex
+7.1.1(74164串并出)/51单片机/74ls164.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：74164.hex
+7.1.1(74164串并出)/52单片机/74ls164.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：74164.hex
+7.1.2(74165并串入)/51单片机/74ls165.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：74165.hex
+7.1.2(74165并串入)/52单片机/74ls165.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：74165.hex
+7.1.3(74245)/51单片机/74ls245.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：74245.hex
+7.1.3(74245)/52单片机/74ls245.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：74245.hex
+7.1.4.2(74373扩展I＼O)/51单片机/74ls373.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：74245.hex
+7.1.4.2(74373扩展I＼O)/52单片机/74ls373.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：74245.hex
+7.1.4.3(74373读写外部数据)/51单片机/74ls373.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：74245.hex
+7.1.4.3(74373读写外部数据)/52单片机/74ls373.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：74245.hex
+7.1.5.3a（8255IO方式）/51单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：8255.hex
+7.1.5.3a（8255IO方式）/52单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：8255.hex
+7.1.5.3b（8255扩展地址方式）/51单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.3b（8255扩展地址方式）/52单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.4（用373扩展8255）/51单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.4（用373扩展8255）/52单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.5a(8255位操作1)/51单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.5a(8255位操作1)/52单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.5b(8255位操作2)/51单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.1.5.5b(8255位操作2)/52单片机/8255.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：8255.hex
+7.2.1（外部ROM中的程序）/51单片机/2764.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：未识别
+7.2.1（外部ROM中的程序）/52单片机/2764.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：未识别
+7.2.2（外部RAM及器件）/51单片机/6264.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：6264.hex
+7.2.2（外部RAM及器件）/52单片机/6264.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52, AT89S52 | Program File：6264.hex
+7.2.3.3(I2C总线基本程序)/51单片机/disp8.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：IIC_24CXX.hex
+7.2.3.3(I2C总线基本程序)/52单片机/disp8.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51 | Program File：IIC_24CXX.hex
+7.2.3.4(2402做打铃器)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：IIC_24CXX.hex
+7.2.3.4(2402做打铃器)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：IIC_24CXX.hex
+7.3.1(ADC0809)/51单片机/0809.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：0809.hex
+7.3.1(ADC0809)/52单片机/0809.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：0809.hex
+7.3.1(ADC0809简化)/51单片机/0809.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：0809.hex
+7.3.1(ADC0809简化)/52单片机/0809.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：0809.hex
+7.3.2(DAC0832)/51单片机/0832.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：0832.hex
+7.3.2(DAC0832)/52单片机/0832.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：0832.hex
+7.4.2(定时器8253)/51单片机/8253.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：8253.hex
+7.4.2(定时器8253)/52单片机/8253.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：8253.hex
+8.2(LM35)/51单片机/LM35.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LM35.hex
+8.2(LM35)/52单片机/LM35.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LM35.hex
+8.4(数组排序)/51单片机/LM35.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LM35.hex
+8.4(数组排序)/52单片机/LM35.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89S52 | Program File：LM35.hex
+8.5.2(18B20)/51单片机/DS1820.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：TC.hex, wuliao\Output\wuliao.hex
+8.5.2(18B20)/52单片机/DS1820.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：TC.hex, wuliao\Output\wuliao.hex
+9.1.2(电机转数控制)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：DCMotor.hex
+9.1.2(电机转数控制)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：DCMotor.hex
+9.1.3(电机转速）/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：DCMotor.hex
+9.1.3(电机转速）/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：DCMotor.hex
+9.2.2(步进电机基础)/51单片机/StepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：StepMotor.hex
+9.2.2(步进电机基础)/52单片机/StepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：StepMotor.hex
+9.2.4(步进电机初始定位)/51单片机/stepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：stepMotor.hex
+9.2.4(步进电机初始定位)/52单片机/stepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：stepMotor.hex
+9.2.5(1测量每毫米步数)/51单片机/stepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：stepMotor.hex
+9.2.5(1测量每毫米步数)/52单片机/stepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：stepMotor.hex
+9.2.5(2跟踪定位)/51单片机/stepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：stepMotor.hex
+9.2.5(2跟踪定位)/52单片机/stepMotor.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：stepMotor.hex
+9.3.4(物料搬运装置)/51单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：wuliao.hex, wuliaoDevice.hex
+9.3.4(物料搬运装置)/52单片机/test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C51, AT89C52 | Program File：wuliao.hex, wuliaoDevice.hex

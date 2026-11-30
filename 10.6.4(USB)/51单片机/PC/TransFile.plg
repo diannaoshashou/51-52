@@ -1,0 +1,35 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: TransFile - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x804 /fo"Release/DEMO.res" /d "NDEBUG" "E:\Public\Tech3\TransFile\DEMO.RC"" 
+Creating temporary file "C:\WINDOWS\TEMP\RSP4324.TMP" with contents
+[
+/nologo /ML /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Release/TransFile.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"E:\Public\Tech3\TransFile\DEMO.C"
+]
+Creating command line "cl.exe @C:\WINDOWS\TEMP\RSP4324.TMP" 
+Creating temporary file "C:\WINDOWS\TEMP\RSP4325.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib CH375DLL.LIB /nologo /subsystem:windows /incremental:no /pdb:"Release/DOWNFILE.pdb" /machine:I386 /out:"Release/DOWNFILE.exe" 
+.\Release\DEMO.OBJ
+.\Release\DEMO.res
+]
+Creating command line "link.exe @C:\WINDOWS\TEMP\RSP4325.TMP"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+DEMO.C
+Linking...
+
+
+
+<h3>Results</h3>
+DOWNFILE.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

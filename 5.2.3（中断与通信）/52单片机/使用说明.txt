@@ -1,0 +1,12 @@
+﻿5.2.3（中断与通信）
+52单片机版本
+
+52版：原AT89S52目标保留；原AT89C51目标升级为AT89C52；原AT89C52保留。
+Keil目标：AT89C52
+修改的C/H源文件数：1；修改工程配置数：0
+
+Keil：打开本目录内.Uv2，按提示转换；Options for Target确认芯片和Create HEX File，Rebuild。检查缺失文件、编译和链接错误。原来的HEX是原作者提供的编译结果（如未改名），不是本次新编译结果。
+Proteus：.DSN及.PWI原样保存。打开DSN，实际器件不是所需型号时，从元件库替换并核对接线；核对原晶振/时钟、Program File指向本目录新HEX。不要跨型号误用HEX。
+
+原理图检查线索：
+test.DSN | 文件内器件字符串（含库定义，不等于实际器件）：AT89C52 | Program File：1602.hex, key.hex

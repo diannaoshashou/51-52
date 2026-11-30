@@ -1,0 +1,80 @@
+#include <REG51.H>
+#define	uint unsigned int
+#define	uchar unsigned char
+delay(uint i){ while(i--);}
+//12864引脚定义
+#define lcdDat P0  /* LCD12864 数据线 */
+sbit cs2= P2^3;    /* 右屏片选，高电平有效 */
+sbit cs1= P2^4;    /* 左屏片选，高电平有效 */
+sbit en = P2^5;    /* 读,写使能,高电平有效，下沿锁定数据 */
+sbit rw = P2^6;    /* 1读\0写 */
+sbit rs = P2^7;    /* 1数据\0指令 */
+
+/** LCM忙检测 **/
+busy12864(){
+	lcdDat=0xff;    //口线置1，防止干扰
+	rs=0; rw=1;	   //置“命令、读”模式
+	//en=1; while(lcdDat&0x80); en=0;//忙等待
+}
+/** 写命令 参数：comDat为要发送的命令 **/
+WriteCom(uchar comDat){  
+    busy12864();     		//忙，则等待
+	rs=0;rw=0;				//置“命令、写”模式
+    lcdDat=comDat;en=1;en=0;//送出命令，并使之有效
+}
+/** 写数据 参数：dat为要发送的数据 **/
+WriteDat(uchar dat){  
+    busy12864();  		 	//忙，则等待
+	rs=1;rw=0;			  	//置“数据、写”模式
+    lcdDat=dat;en=1;en=0;	//送出数据，并使之有效
+}
+//清屏函数
+void clrLCD(){
+	uchar i,j;
+	cs1=cs2=1;			   //同时选中左右屏
+	for(i=0;i<8;i++){	   //共8页
+		WriteCom(0xB8+i);  //光标到i页
+		WriteCom(0x40);	   //光标到页首
+		for(j=0;j<64;j++)WriteDat(0); //写0清屏
+	}
+}
+/** 初始化12864 **/
+Init12864(){
+	lcdDat=0xff;   //口线置1，防止干扰
+	rs=0; rw=1;	   //置“命令、读”模式
+	//en=1; while(lcdDat&0x10); en=0;//等待复位完成
+	WriteCom(0x3f);	  //开显示
+	WriteCom(0xc0);	  //设置显示起始行
+	clrLCD();		  //清屏
+}
+uchar code zm5x8_Table[][5]={
+	0x3E,0x51,0x49,0x45,0x3E, // -0-
+	0x00,0x42,0x7F,0x40,0x00, // -1-
+	0x62,0x51,0x49,0x49,0x46, // -2-
+	0x21,0x41,0x49,0x4D,0x33, // -3-
+	0x18,0x14,0x12,0x7F,0x10, // -4-
+	0x27,0x45,0x45,0x45,0x39, // -5-
+	0x3C,0x4A,0x49,0x49,0x31, // -6-
+	0x01,0x71,0x09,0x05,0x03, // -7-
+	0x36,0x49,0x49,0x49,0x36, // -8-
+	0x46,0x49,0x49,0x29,0x1E, // -9-
+};
+/** 5*8点阵显示 **/
+/** 参数：row页数，col列号，n字模号 **/
+show5x8(uchar row,uchar col,uchar n){
+	uchar i;
+	if(col<64){cs1=1,cs2=0;} //设置左右屏
+	else {cs1=0,cs2=1,col-=64;}
+	WriteCom(0xb8+row);
+	WriteCom(0x40+col);
+	for(i=0;i<5;i++)WriteDat(zm5x8_Table[n][i]);
+}
+void main(){
+	Init12864();	   //初始化
+	show5x8(0,0,1);
+	show5x8(0,10,2);
+	show5x8(3,10,3);
+	while(1){
+		
+	}
+}
