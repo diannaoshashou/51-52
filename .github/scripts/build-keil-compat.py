@@ -25,26 +25,30 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 os.chdir(str(ROOT))
 
+def show(message):
+    # Guarantee ASCII even for Unicode paths and upstream error messages.
+    print(str(message).encode("ascii", "backslashreplace").decode("ascii"))
+
 def main():
     import build_patch
     if "--self-test" in sys.argv:
         catalog = build_patch.load_catalog(build_patch.DEFAULT_CATALOG)
         assert catalog["translations"]["string_table"]
-        print("Runtime and catalog OK: Python " + sys.version.split()[0])
+        show("Runtime and catalog OK: Python " + sys.version.split()[0])
         return 0
     args = sys.argv[1:]
     mode = args.pop(0) if args else "preview"
     if mode not in ("preview", "install", "restore"):
-        print("用法：preview.cmd / install.cmd / restore.cmd [--target 路径]")
+        show("Usage: preview.cmd / install.cmd / restore.cmd [--target PATH]")
         return 2
     if args and (len(args) != 2 or args[0] != "--target"):
-        print("只支持附加参数 --target 和 UV4.exe 的路径。")
+        show("Only --target PATH is supported.")
         return 2
     logdir = Path(tempfile.mkdtemp(prefix="keil-zh-"))
     report = logdir / "report.json"
     capture = io.StringIO()
-    print("Keil 汉化工具 | " + {"preview":"兼容性检查","install":"安装汉化","restore":"恢复英文"}[mode])
-    print("Python " + sys.version.split()[0])
+    show("Keil Chinese Patch | " + {"preview":"CHECK","install":"INSTALL","restore":"RESTORE"}[mode])
+    show("Python: " + sys.version.split()[0])
     sys.argv = [str(ROOT / "build_patch.py")] + args + ["--report", str(report)]
     if mode == "preview":
         sys.argv.append("--dry-run")
@@ -66,32 +70,39 @@ def main():
             traceback.print_exc()
             rc = 1
     log = logdir / "detail.log"
-    log.write_text(capture.getvalue(), encoding="utf-8")
+    details = capture.getvalue()
+    log.write_text(details, encoding="utf-8")
     if report.is_file():
         data = json.loads(report.read_text(encoding="utf-8"))
-        print("Keil 版本：" + data["target_version"])
-        print("词库匹配：{:.2%} ({}/{})".format(data["coverage"]["ratio"], data["coverage"]["matched"], data["coverage"]["total"]))
+        show("Keil version: " + data["target_version"])
+        show("Match: {:.2%} ({}/{})".format(data["coverage"]["ratio"], data["coverage"]["matched"], data["coverage"]["total"]))
         if rc == 0 and data["compatibility"]["accepted"]:
-            print("结果：" + ("检查通过，未修改 Keil。" if mode == "preview" else "汉化成功，请重新打开 Keil。"))
+            show("[OK] Compatible. No files changed." if mode == "preview" else "[OK] Chinese patch installed. Reopen Keil.")
             if mode == "install":
-                print("原版备份：" + str(data.get("backup", "")))
+                show("Original backup: " + str(data.get("backup", "")))
         elif rc == 2:
-            print("结果：兼容性检查未通过，未修改 Keil。")
+            show("[FAIL] Compatibility check failed. No files changed.")
     elif rc == 0 and mode == "restore":
-        print(capture.getvalue().strip())
+        if "\u8fd8\u539f\u539f\u7248" in details and "\u5df2\u4ece" in details:
+            show("[OK] Original English executable restored. Reopen Keil.")
+        elif "\u6ca1\u6709\u53d1\u73b0\u6c49\u5316\u75d5\u8ff9" in details:
+            show("[INFO] No backup or Chinese copy found. Nothing to restore.")
+        else:
+            show("[INFO] Restore finished. Check detail.log for the result.")
+        if "\u8b66\u544a" in details:
+            show("[WARN] Some files could not be removed. See detail.log.")
     if rc != 0:
         if rc != 2:
-            print("结果：执行失败。请关闭 Keil，核对安装路径和写入权限。")
-            print("需要时右键 install.cmd 或 restore.cmd，以管理员身份运行。")
-        lines = [line for line in capture.getvalue().splitlines() if line.strip()]
-        if lines:
-            print("详细原因：" + lines[-1])
-    print("详细日志：" + str(log))
+            show("[FAIL] Operation failed. Close Keil and check the path and permissions.")
+            show("If needed, right-click the script and select Run as administrator.")
+        show("See detail.log for the original error.")
+    show("Log: " + str(log))
     return rc
 
 if __name__ == "__main__":
     if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(errors="backslashreplace")
+        sys.stdout.reconfigure(encoding="ascii", errors="backslashreplace")
+        sys.stderr.reconfigure(encoding="ascii", errors="backslashreplace")
     sys.exit(main())
 '''
 
@@ -173,13 +184,23 @@ Win7 SP1 自动使用官方 Python 3.8.10 32位便携版；32位 Win10 同样走
 Win7 需要 KB2533623 或其替代更新，以及 Universal CRT（KB2999226 或替代更新）。
 旧系统或 Python 3.8 已停止安全维护，仅建议用于离线教学。
 匹配阈值保留 70%，原版自动备份，未匹配的词条保留英文。
+终端提示统一使用纯 ASCII 英文，不切换 CMD 代码页；Keil 界面仍为中文。
+[OK] 表示成功，[FAIL] 表示失败，[INFO] 表示提示，[WARN] 表示警告。
+完整 UTF-8 日志保存在终端显示的 detail.log 路径（非 ASCII 路径字符以转义形式显示）。
 不包含 Keil 本体、许可证或破解程序。修改资源会使原厂数字签名失效。
 未在实际 Win7 / Win10 Keil 安装上进行验证，不保证所有版本可用。
 """, encoding="utf-8-sig")
     for f in [src / "build_patch.py",src / "launcher.py",*sorted((src / "tools").glob("*.py"))]:
         ast.parse(f.read_text(encoding="utf-8-sig"), filename=str(f), feature_version=(3,8))
     for runtime in [src / "tools/python/python.exe",legacy / "python.exe"]:
-        subprocess.run([str(runtime),str(src / "launcher.py"),"--self-test"], cwd=src, check=True)
+        check = subprocess.run([str(runtime),str(src / "launcher.py"),"--self-test"], cwd=src, check=True, capture_output=True)
+        check.stdout.decode("ascii")
+        check.stderr.decode("ascii")
+        print(check.stdout.decode("ascii").strip())
+        bad = subprocess.run([str(runtime),str(src / "launcher.py"),"preview","--target",str(work / "missing-测试.exe")], cwd=src, capture_output=True)
+        assert bad.returncode != 0
+        assert "[FAIL]" in bad.stdout.decode("ascii")
+        bad.stderr.decode("ascii")
     env = dict(os.environ, KEIL_ZH_NO_PAUSE="1")
     subprocess.run(["cmd.exe","/d","/c","preview.cmd","--self-test"], cwd=src, env=env, check=True)
     DEST.parent.mkdir(parents=True,exist_ok=True)
