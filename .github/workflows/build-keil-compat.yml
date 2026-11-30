@@ -1,0 +1,23 @@
+name: Build Keil Chinese compatibility ZIP
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/build-keil-compat.yml', '.github/scripts/build-keil-compat.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and smoke-test both Windows Python runtimes
+        run: python .github/scripts/build-keil-compat.py
+      - name: Commit compatibility ZIP
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "Keil汉化/"
+          git diff --cached --quiet || git commit -m "Add Keil Chinese compatibility ZIP for Windows 7 and 10"
+          git push origin HEAD:main
