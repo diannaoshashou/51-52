@@ -1,0 +1,66 @@
+name: Unpack MCU archive
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/unpack-zip.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: unpack-mcu-archive
+  cancel-in-progress: false
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack archive
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, zipfile, tempfile, shutil, stat, subprocess
+          root = pathlib.Path.cwd()
+          archive = root / '单片机C.zip'
+          assert subprocess.check_output(['git','hash-object',str(archive)], text=True).strip() == '58a4de58e36aface90837683f740c87f1272a3d8', 'Archive changed'
+          with tempfile.TemporaryDirectory() as temp:
+              staging = pathlib.Path(temp)
+              with zipfile.ZipFile(archive, metadata_encoding='gbk') as z:
+                  assert z.testzip() is None, 'CRC check failed'
+                  files = [x for x in z.infolist() if not x.is_dir()]
+                  assert files and sum(x.file_size for x in files) < 1024**3
+                  seen = set()
+                  for item in z.infolist():
+                      p = pathlib.PurePosixPath(item.filename)
+                      assert p.parts and not p.is_absolute() and '..' not in p.parts and not any(s.lower() in ('.git','.github') for s in p.parts) and '\\' not in item.filename and ':' not in p.parts[0], item.filename
+                      assert not stat.S_ISLNK(item.external_attr >> 16), item.filename
+                      if not item.is_dir():
+                          assert p not in seen, item.filename
+                          seen.add(p)
+                  z.extractall(staging)
+              children = list(staging.iterdir())
+              while len(children) == 1 and children[0].is_dir():
+                  staging = children[0]
+                  children = list(staging.iterdir())
+              assert any(p.is_dir() for p in children)
+              assert not any(p.name in ('.git','.github',archive.name) for p in children)
+              assert sum(p.is_file() for p in staging.rglob('*')) == len(files)
+              for p in root.iterdir():
+                  if p.name in ('.git','.github',archive.name):
+                      continue
+                  if p.is_dir() and not p.is_symlink():
+                      shutil.rmtree(p)
+                  else:
+                      p.unlink()
+              for p in children:
+                  if p.is_dir():
+                      shutil.copytree(p,root/p.name)
+                  else:
+                      shutil.copy2(p,root/p.name)
+              print(f'Extracted {len(files)} verified files into repository root; kept original ZIP.')
+          PY
+          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Extract MCU archive into repository root"
+          git push origin HEAD:main
